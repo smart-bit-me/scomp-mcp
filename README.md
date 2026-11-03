@@ -36,6 +36,23 @@ scomp --mode full
 
 Use `--mode readonly` when the local model should only observe the session.
 
+### Homebrew (macOS and Linux)
+
+```sh
+brew tap smart-bit-me/scomp
+brew trust smart-bit-me/scomp   # Homebrew 7+ only loads third-party taps you trust
+brew install scomp-mcp
+```
+
+The agent for the remote host comes from the same tap (`brew install scomp`). Upgrade with
+`brew upgrade scomp-mcp`. The formula is maintained in
+[smart-bit-me/homebrew-scomp](https://github.com/smart-bit-me/homebrew-scomp).
+
+Homebrew installs the executable at `$(brew --prefix)/bin/scomp-mcp` (for example
+`/opt/homebrew/bin/scomp-mcp` on Apple silicon). Use that absolute path wherever the
+steps below show `$HOME/.local/bin/scomp-mcp`; GUI and IDE launches often do not see
+Homebrew's directory on their PATH.
+
 ### Build and install
 
 ```sh
