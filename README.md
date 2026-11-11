@@ -291,3 +291,9 @@ Licensed under the **GNU Affero General Public License v3.0** — see
 [`LICENSE`](LICENSE), matching `scomp-agent`.
 
 [codex-mcp]: https://learn.chatgpt.com/docs/extend/mcp
+
+## Implementation steps
+
+See [TODO.md](TODO.md) for small component changes and validation steps. Shared
+product priorities and cross-component decisions are maintained separately in
+the private project plans.

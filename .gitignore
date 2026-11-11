@@ -4,3 +4,6 @@ vendor/
 rpmbuild/
 rpm-results/
 *.test
+
+# Local IDE metadata
+.idea/
